@@ -1,0 +1,23 @@
+{
+  "scanRoots": [
+    "BepInEx/plugins",
+    "BepInEx/patchers"
+  ],
+  "extraFiles": [
+    "EscapeFromTarkov_Data/Managed/Unity.VectorGraphics.dll",
+    "EscapeFromTarkov_Data/Managed/Unity.InternalAPIEngineBridge.003.dll"
+  ],
+  "excludeModFolders": [],
+  "excludePatterns": [
+    "**/*.log",
+    "**/*.pdb",
+    "**/desktop.ini",
+    "**/Thumbs.db",
+    "**/.DS_Store",
+    "SAIN/EditorDefaults.json"
+  ],
+  "requireToken": true,
+  "accessToken": "",
+  "publicAddress": "",
+  "serverName": "Co-op server"
+}
