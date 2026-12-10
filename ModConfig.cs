@@ -6,8 +6,7 @@ public sealed class ModConfig
     [
         "BepInEx/plugins",
         "BepInEx/patchers",
-        "SPT/user/mods",
-        "user/mods",
+        "SPT_Runtime/user/mods",
     ];
 
     public List<string> ExcludeModFolders { get; set; } = ["ModInventory"];
